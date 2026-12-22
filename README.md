@@ -1,0 +1,1 @@
+This was an improvised fix for my Engineering Ambassador job.  I needed guests to scan a QR code and bring up a pdf of a one pager on a lab space. OneDrive didnt work, so i used Github pages to host the files and have a QR code link to them.
